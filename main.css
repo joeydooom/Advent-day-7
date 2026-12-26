@@ -1,7 +1,7 @@
 body{
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif, sans-serif;
     text-align: center;
-    background-color: #26c6d1;
+    background: linear-gradient(to bottom, #416eb1, #426091);
     text-align: center;
     padding: 16px;
     min-height: 100vh;
@@ -31,7 +31,7 @@ button{
     height: auto;
 }
 #tree.placing {
-    outline: 3px dashed gold;
+    outline: 3px dashed rgb(68, 61, 170);
 }
 .outline {
     background: transparent;
@@ -41,6 +41,7 @@ button{
     position: absolute;
     width: 10%;
     transform: translate(-50%, -50%);
+    
 }
  
 .gift:hover {
@@ -49,4 +50,26 @@ button{
  
 #tree.placing .gift {
     pointer-events: none;
+    
 }
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+#picker input:checked + img {
+    
+    background-color: rgba(42, 196, 188, 0.2); 
+    flex-wrap: wrap;
+    border: 5px solid rgba(31, 41, 182, 0.8);
+
+    
+}
+#writeBox{
+    background-color: rgb(111, 168, 166, 0.5);
+}
+
